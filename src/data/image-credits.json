@@ -7,6 +7,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:Acer_Nitro_5.png",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
+  "airpods-4": {
+    "title": "Airpods 4",
+    "author": "AppleFans 1",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Airpods_4.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "airpods-max": {
     "title": "Apple airpods max 1",
     "author": "Arne Müseler",
@@ -23,6 +31,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "akg-k701": {
+    "title": "AKG K701 headphones",
+    "author": "Jud McCranie",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AKG_K701_headphones.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "apple-airtag": {
     "title": "Airtag - 6",
     "author": "KKPCW",
@@ -31,12 +47,92 @@
     "source": "https://commons.wikimedia.org/wiki/File:Airtag_-_6.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "apple-pencil-pro": {
+    "title": "ApplePencilPro2",
+    "author": "Jtosman",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:ApplePencilPro2.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "apple-studio-display": {
+    "title": "Apple Studio Display 2024",
+    "author": "Seasider53",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Studio_Display_2024.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
   "apple-watch-ultra-2": {
     "title": "Apple Watch Ultra 2",
     "author": "Pangalau",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_2.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "asus-strix-rtx-4090": {
+    "title": "Asus Strix RTX 4090",
+    "author": "Benlisquare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asus_Strix_RTX_4090.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "asus-tuf-b450-plus": {
+    "title": "ASUS TUF B450-PLUS GAMING 20181221",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ASUS_TUF_B450-PLUS_GAMING_20181221.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "ath-m70x": {
+    "title": "Audio-Technica ATH-M70x Headphones",
+    "author": "ChromeGames923",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audio-Technica_ATH-M70x_Headphones.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "beyerdynamic-dt-770-pro": {
+    "title": "Beyerdynamic DT 770 PRO Headphones",
+    "author": "Mike Russell",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beyerdynamic_DT_770_PRO_Headphones.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "blue-yeti": {
+    "title": "Blue Yeti Blackout",
+    "author": "Morn",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "bose-qc35-ii": {
+    "title": "Bose QuietComfort 35 II Wireless Headphones",
+    "author": "Carsonjp21",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_35_II_Wireless_Headphones.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "chromecast-google-tv": {
+    "title": "Chromecast-with-Google-TV-snow-color-on-wood-table2",
+    "author": "Y2kcrazyjoker4",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chromecast-with-Google-TV-snow-color-on-wood-table2.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "core-i7-13700k": {
+    "title": "Intel Core i7 13700K",
+    "author": "4300streetcar",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Intel_Core_i7_13700K.jpg",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
   "corsair-vengeance-rgb-ddr5": {
@@ -55,6 +151,54 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dell_XPS_13_9300.jpg",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
+  "dualsense": {
+    "title": "Playstation DualSense Controller",
+    "author": "Alex Cochrane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "echo-dot-5": {
+    "title": "The black Amazon Echo Dot (fifth generation) on wooden table",
+    "author": "Radom1967",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_black_Amazon_Echo_Dot_(fifth_generation)_on_wooden_table.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "eizo-cg277": {
+    "title": "Monitor-Eizo-CG277-BK-27inches-01",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monitor-Eizo-CG277-BK-27inches-01.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "eizo-ev3240x": {
+    "title": "EIZO FlexScan EV3240X",
+    "author": "Benoit-O",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:EIZO_FlexScan_EV3240X.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "fairphone-5": {
+    "title": "Fairphone 5",
+    "author": "Fairphone",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairphone_5.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "galaxy-a55": {
+    "title": "Samsung Galaxy A55 5G 2024 (cropped)",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A55_5G_2024_(cropped).jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
   "galaxy-s23-ultra": {
     "title": "Samsung Galaxy S23 Ultra, 512 GB, Lavender 20230416 HOF00318 RAW-Export cens",
     "author": "PantheraLeo1359531",
@@ -71,6 +215,38 @@
     "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_Ultra_Backside.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "galaxy-s25-ultra": {
+    "title": "Samsung Galaxy S25 Ultra Titanium Silverblue",
+    "author": "Alvis Jean",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25_Ultra_Titanium_Silverblue.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "galaxy-smarttag": {
+    "title": "Galaxy SmartTag",
+    "author": "Havok",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galaxy_SmartTag.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "garmin-forerunner-165": {
+    "title": "Garmin Forerunner 165",
+    "author": "Ed Crystal",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Garmin_Forerunner_165.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "homepod-2": {
+    "title": "HomePod 2024",
+    "author": "Seasider53",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HomePod_2024.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "homepod-mini": {
     "title": "Apple HomePod mini",
     "author": "Arne Müseler",
@@ -78,6 +254,14 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Apple_HomePod_mini.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "hp-elitebook-840-g8": {
+    "title": "HP EliteBook 840 G8",
+    "author": "Infinatious",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HP_EliteBook_840_G8.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
   "hp-spectre-x360-13": {
     "title": "Hp Spectre x360",
@@ -87,6 +271,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:Hp_Spectre_x360.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "iphone-15": {
+    "title": "Apple iPhone 15 Pink - back view (November 1, 2024)",
+    "author": "メイド理世",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_15_Pink_-_back_view_(November_1,_2024).jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "iphone-15-pro": {
     "title": "IPhone 15 Pro",
     "author": "Kyu3",
@@ -94,6 +286,46 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro.jpg",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "iphone-16": {
+    "title": "IPhone 16 Ultramarine Rear",
+    "author": "Padgriffin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Ultramarine_Rear.png",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "iphone-17": {
+    "title": "IPhone 17 (Lavender) - Backside",
+    "author": "AzureSaturn",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Lavender)_-_Backside.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "iphone-17-pro": {
+    "title": "IPhone 17 Pro backside (Cosmic Orange) (Oct 1, 2025)",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_backside_(Cosmic_Orange)_(Oct_1,_2025).jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "iphone-air": {
+    "title": "IPhone Air (Sky Blue)",
+    "author": "Eugen Prostakov",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_Air_(Sky_Blue).png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "jbl-clip-5": {
+    "title": "JBL Clip 5 Gray",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JBL_Clip_5_Gray.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
   },
   "jbl-go-2": {
     "title": "JBL GO2 Bluetooth speaker, waterproof, size of cigarette pack",
@@ -103,6 +335,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:JBL_GO2_Bluetooth_speaker,_waterproof,_size_of_cigarette_pack.jpg",
     "changes": "skajet anësore të zgjatura, zvogëluar, kthyer në WebP"
   },
+  "jbl-go-4": {
+    "title": "JBL GO4 Speaker",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JBL_GO4_Speaker.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
   "jbl-live-650btnc": {
     "title": "JBL LIVE 650 BTNC (Over-Ear Noise Cancelling Headphone). (51127342181)",
     "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
@@ -110,6 +350,14 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:JBL_LIVE_650_BTNC_(Over-Ear_Noise_Cancelling_Headphone)._(51127342181).jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "keychron-k4": {
+    "title": "Keychron K4 mechanical keyboard",
+    "author": "iMoD Official YouTube channel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Keychron_K4_mechanical_keyboard.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
   "lg-ultrafine-5k": {
     "title": "LG UltraFine 5K Display",
@@ -127,12 +375,108 @@
     "source": "https://commons.wikimedia.org/wiki/File:Logitech_G502_Hero.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "logitech-g515": {
+    "title": "Logitech G515 Lightspeed TKL Wireless Keyboard",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_G515_Lightspeed_TKL_Wireless_Keyboard.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
   "logitech-g923": {
     "title": "Logitech G923 (PlayStation variant) complete set",
     "author": "FreeMediaKid!",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Logitech_G923_(PlayStation_variant)_complete_set.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-k120": {
+    "title": "Logitech K120 Keyboard",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_K120_Keyboard.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-k380": {
+    "title": "Logitech K380 CJK Keyboard",
+    "author": "Cangjie6",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_K380_CJK_Keyboard.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-k400-plus": {
+    "title": "Logitech K400 Plus Computer Keyboard",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_K400_Plus_Computer_Keyboard.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-m185": {
+    "title": "Logitech M185 mouse HS01",
+    "author": "Hayden Schiff",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_M185_mouse_HS01.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-m196": {
+    "title": "Logitech M196 wireless mouse",
+    "author": "MJGTMKME123",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_M196_wireless_mouse.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-m240": {
+    "title": "Logitech M240 Silent Bluetooth Mouse",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_M240_Silent_Bluetooth_Mouse.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "logitech-mx-keys": {
+    "title": "Logitech MX Keys YR0073 Wireless Keyboard",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_MX_Keys_YR0073_Wireless_Keyboard.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-mx-master-3s": {
+    "title": "Logitech MX Master 3S HS01",
+    "author": "Hayden Schiff",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_MX_Master_3S_HS01.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "logitech-mx-vertical": {
+    "title": "Logitech MX Vertical Ergonomic Mouse",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_MX_Vertical_Ergonomic_Mouse.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "logitech-streamcam": {
+    "title": "Logicool StreamCam (cropped)",
+    "author": "Masahiko OHKUBO from Kobe, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logicool_StreamCam_(cropped).jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "macbook-air-13-m4": {
+    "title": "MacBook Air (13-inch, M4, Silver)",
+    "author": "AzureSaturn",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(13-inch,_M4,_Silver).jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
   "macbook-air-m1": {
@@ -143,6 +487,46 @@
     "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_M1_Silver_PNG.png",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
+  "macbook-pro-14-m5": {
+    "title": "MacBook Pro (14-inch, M5, Space Black)",
+    "author": "AzureSaturn",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_(14-inch,_M5,_Space_Black).jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "macbook-pro-16-m4-pro": {
+    "title": "MacBook Pro (16-inch, M4 Pro, Silver)",
+    "author": "AzureSaturn",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_(16-inch,_M4_Pro,_Silver).jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "magic-keyboard": {
+    "title": "Apple Magic Keyboard - US",
+    "author": "Fletcher",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_-_US.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "magic-mouse": {
+    "title": "Magic Mouse",
+    "author": "Yutaka Tsutano from Lincoln, United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magic_Mouse.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "meta-quest-3s": {
+    "title": "Meta Quest 3S",
+    "author": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
   "msi-rtx-2080-gaming-x-trio": {
     "title": "2023 MSI GeForce RTX 2080 Gaming X Trio (1)",
     "author": "Jacek Halicki",
@@ -151,12 +535,76 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(1).jpg",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
+  "nest-audio": {
+    "title": "Google Nest Audio",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Nest_Audio.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "nest-mini": {
+    "title": "Nest Mini 2nd gen. cropped image",
+    "author": "Natixd123",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nest_Mini_2nd_gen._cropped_image.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "nintendo-switch-lite": {
+    "title": "Nintendo Switch Lite representation",
+    "author": "GerdeeX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_representation.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "nintendo-switch-oled": {
+    "title": "Nintendo Switch – OLED-Modell, Konsole und Dock 20230506",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_%E2%80%93_OLED-Modell,_Konsole_und_Dock_20230506.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "noctua-nh-d15": {
+    "title": "NH-D15 with classic fans",
+    "author": "Kaleb Kloppe",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NH-D15_with_classic_fans.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "pixel-8": {
+    "title": "Google Pixel 8 Rose rear",
+    "author": "IXTA9839",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_rear.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "pixel-buds-pro": {
+    "title": "Pixel Buds Pro, orange",
+    "author": "Mliu92",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pixel_Buds_Pro,_orange.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "playstation-5": {
     "title": "PlayStation 5 and DualSense with transparent background",
     "author": "Soberian (this retouched file) Osh33m (original photograph)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "raspberry-pi-5": {
+    "title": "Raspberry Pi 5 -- 2025 -- 0009-16",
+    "author": "Anil Öztas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_--_2025_--_0009-16.jpg",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
   "razer-basilisk-v3": {
@@ -167,6 +615,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:Razer_Basilisk_V3_3.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "razer-deathadder-elite": {
+    "title": "Razer DeathAdder Elite-front oblique-ar 16to10-fs PNr°0465",
+    "author": "D-Kuru",
+    "license": "CC BY-SA 3.0 at",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Razer_DeathAdder_Elite-front_oblique-ar_16to10-fs_PNr%C2%B00465.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
   "razer-ornata-chroma": {
     "title": "Razer Ornata Chroma keyboard-top PNr°0463",
     "author": "D-Kuru",
@@ -175,12 +631,68 @@
     "source": "https://commons.wikimedia.org/wiki/File:Razer_Ornata_Chroma_keyboard-top_PNr%C2%B00463.jpg",
     "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
   },
+  "redmi-note-12": {
+    "title": "Redmi Note 12 back",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_12_back.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "rog-xbox-ally-x": {
     "title": "ROG Xbox Ally",
     "author": "XBOX 360 ONE",
     "license": "Domen publik",
     "licenseUrl": null,
     "source": "https://commons.wikimedia.org/wiki/File:ROG_Xbox_Ally.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "roomba-i7": {
+    "title": "IRobot Roomba i7+",
+    "author": "Auledas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IRobot_Roomba_i7%2B.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "ryzen-7-5800x": {
+    "title": "AMD Ryzen 7 5800X 19339",
+    "author": "Michael Wolf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_7_5800X_19339.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "ryzen-9-7900x": {
+    "title": "AMD Ryzen 9 7900X",
+    "author": "CristoCalis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_9_7900X.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "samsung-870-qvo-8tb": {
+    "title": "Samsung 870 QVO 8TB SATA 2,5 Zoll Internes Solid State Drive (SSD) (MZ-77Q8T0BW) 20211008 SSD023 corr",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "sapphire-rx-7900-xtx": {
+    "title": "Sapphire AMD Radeon RX 7900 XTX",
+    "author": "Geni",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sapphire_AMD_Radeon_RX_7900_XTX.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "sennheiser-hd-800-s": {
+    "title": "Sennheiser HD800S",
+    "author": "Benlisquare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sennheiser_HD800S.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
   "sony-wh-ch510": {
@@ -191,6 +703,54 @@
     "source": "https://commons.wikimedia.org/wiki/File:Sony_WH-CH510_Bluetooth_Over-Ear_Headphone.jpg",
     "changes": "prerë, zvogëluar, kthyer në WebP"
   },
+  "steam-deck": {
+    "title": "Steam Deck (front)",
+    "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "steelseries-apex-5": {
+    "title": "SteelSeries Apex 5",
+    "author": "Gregory Karastergios",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:SteelSeries_Apex_5.jpg",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "stream-deck-plus": {
+    "title": "Elgato Stream Deck +",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elgato_Stream_Deck_%2B.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "surface-laptop-7": {
+    "title": "Microsoft Surface Laptop 7",
+    "author": "StrangeApparition2011",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Laptop_7.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "surface-pro-9": {
+    "title": "Surface Pro 9 in Sapphire colour",
+    "author": "Kyler Chin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Surface_Pro_9_in_Sapphire_colour.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "thinkpad-e14-gen-7": {
+    "title": "Lenovo ThinkPad E14 G7 14 WUXGA",
+    "author": "Rakoon",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_E14_G7_14_WUXGA.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
   "thinkpad-t14-gen-2": {
     "title": "Lenovo ThinkPad T14 Gen 2 AMD",
     "author": "ThinhproVN",
@@ -198,5 +758,45 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_T14_Gen_2_AMD.jpg",
     "changes": "prerë, ekrani i errësuar, zvogëluar, kthyer në WebP"
+  },
+  "thinkpad-t480": {
+    "title": "ThinkPad T480 (2) (cropped)",
+    "author": "Elizabeth K. Joseph",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ThinkPad_T480_(2)_(cropped).jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
+  },
+  "xbox-controller": {
+    "title": "Xbox Series Controller Carbon Black",
+    "author": "uKER",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Carbon_Black.jpg",
+    "changes": "prerë, zvogëluar, kthyer në WebP"
+  },
+  "xbox-series-s": {
+    "title": "Xbox Series S with controller (transparent background)",
+    "author": "AsmodeanUnderscore",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller_(transparent_background).png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "xbox-series-x": {
+    "title": "Xbox Series X mit Controller (transparent background)",
+    "author": "Der. Bellemer",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_mit_Controller_(transparent_background).png",
+    "changes": "vendosur në sfond të bardhë, zvogëluar, kthyer në WebP"
+  },
+  "xiaomi-smart-band-8": {
+    "title": "Xiaomi Mi Band 8",
+    "author": "DeadJacb",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_Band_8.jpg",
+    "changes": "sfondi i zgjeruar me turbullim, zvogëluar, kthyer në WebP"
   }
 }

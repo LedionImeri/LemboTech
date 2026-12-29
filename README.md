@@ -18,8 +18,8 @@ no payments are processed.
 | 5 | Product details and cart | Done |
 | 6 | Checkout and orders | Done |
 | 7 | Admin dashboard | Done |
-| 8 | Demo product data | Next |
-| 9 | Testing and security review | Planned |
+| 8 | Demo product data (100 products) | Done |
+| 9 | Testing and security review | Next |
 | 10 | GitHub and Vercel deployment | Planned |
 
 ## Run it locally

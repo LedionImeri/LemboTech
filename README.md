@@ -7,6 +7,8 @@ A B2C electronics store for the Kosovo market, built for the university seminar
 Albanian and prices are in euros. It is a demonstration: orders are simulated and
 no payments are processed.
 
+Live site: https://lembotech-sandy.vercel.app
+
 ## Status
 
 | Phase | Scope | State |
@@ -20,7 +22,7 @@ no payments are processed.
 | 7 | Admin dashboard | Done |
 | 8 | Demo product data (100 products) | Done |
 | 9 | Testing and security review | Done |
-| 10 | GitHub and Vercel deployment | Next |
+| 10 | GitHub and Vercel deployment | Done |
 
 ## Run it locally
 
@@ -76,6 +78,17 @@ To change the database later, edit `prisma/schema.prisma` and run
 | `npm run admin:create` | Create the administrator or reset the password |
 | `npm run db:status` | Compare the database with the migrations |
 | `npm run db:studio` | Browse the data |
+
+## Deployment
+
+The site runs on Vercel. Every push to `main` is built and published automatically.
+
+- Vercel needs two environment variables: `DATABASE_URL` (the pooled Neon address) and
+  its own `AUTH_SECRET`. Leave out `AUTH_URL`; the address is detected.
+- `vercel.json` runs the site in Frankfurt, next to the Neon database.
+- The live site and a local copy with the same `DATABASE_URL` share one database.
+- Vercel does not change the database. After adding a migration, run `npm run db:deploy`
+  before pushing the code that needs it.
 
 ## Structure
 

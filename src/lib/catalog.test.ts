@@ -42,6 +42,14 @@ describe("parseCatalogFilters", () => {
     expect(parse("nga=99999999999999").minPrice).toBe(99_999_999);
   });
 
+  it("removes null characters, which the database refuses", () => {
+    expect(parse("kerko=mac%00book&kategoria=%00&marka=%00&marka=JBL%00")).toEqual({
+      ...emptyFilters,
+      search: "macbook",
+      brands: ["JBL"],
+    });
+  });
+
   it("swaps a reversed price range", () => {
     expect(parse("nga=500&deri=100")).toMatchObject({ minPrice: 100, maxPrice: 500 });
   });

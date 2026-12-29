@@ -108,7 +108,8 @@ export type UploadResult = { ok: true; path: string } | { ok: false; message: st
 
 export async function uploadImageAction(formData: FormData): Promise<UploadResult> {
   await requireAdmin();
-  const file = formData.get("foto");
+  // A request made by hand can contain anything.
+  const file = formData instanceof FormData ? formData.get("foto") : null;
   const path = file instanceof File ? await storeImage(file) : null;
   return path
     ? { ok: true, path }

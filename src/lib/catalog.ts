@@ -44,6 +44,9 @@ export function parsePrice(value: string | null | undefined) {
   return Math.min(Number(text), MAX_PRICE);
 }
 
+/** Text from the address bar. PostgreSQL refuses the null character ("%00"). */
+const toText = (value: string | null) => (value ?? "").replaceAll("\0", "").trim();
+
 /** Reads filters from the address bar. Unusable values are ignored, never an error. */
 export function parseCatalogFilters(params: URLSearchParams): CatalogFilters {
   let minPrice = parsePrice(params.get("nga"));
@@ -56,12 +59,12 @@ export function parseCatalogFilters(params: URLSearchParams): CatalogFilters {
   const page = params.get("faqja") ?? "";
   const brands = params
     .getAll("marka")
-    .map((brand) => brand.trim())
+    .map(toText)
     .filter(Boolean);
 
   return {
-    search: (params.get("kerko") ?? "").trim().replace(/\s+/g, " ").slice(0, 80),
-    category: params.get("kategoria")?.trim() || null,
+    search: toText(params.get("kerko")).replace(/\s+/g, " ").slice(0, 80),
+    category: toText(params.get("kategoria")) || null,
     brands: [...new Set(brands)].slice(0, 30),
     minPrice,
     maxPrice,

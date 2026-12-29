@@ -19,8 +19,8 @@ no payments are processed.
 | 6 | Checkout and orders | Done |
 | 7 | Admin dashboard | Done |
 | 8 | Demo product data (100 products) | Done |
-| 9 | Testing and security review | Next |
-| 10 | GitHub and Vercel deployment | Planned |
+| 9 | Testing and security review | Done |
+| 10 | GitHub and Vercel deployment | Next |
 
 ## Run it locally
 
@@ -148,3 +148,7 @@ Rules the later phases build on:
   that changes products or categories must call `updateTag(CATALOG_TAG)`. The product
   list itself is never cached.
 - Totals, stock and roles are always decided on the server.
+- The content security policy in `next.config.ts` allows only this site as a source. Add a
+  source there before using an outside script, font or image.
+- `lockProducts` uses `FOR NO KEY UPDATE`. With `FOR UPDATE`, an order and a customer who
+  signs in with a full cart can block each other.

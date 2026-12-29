@@ -285,3 +285,14 @@ model RateLimit {
   @@index([resetAt])
   @@map("rate_limits")
 }
+
+/// Photos uploaded by administrators, served at /foto/<id>.
+model Image {
+  id        String   @id @default(uuid(7)) @db.Uuid
+  /// Always WebP, re-encoded by the server.
+  data      Bytes
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+
+  @@index([createdAt])
+  @@map("images")
+}

@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   cacheComponents: true,
   partialPrefetching: true,
+  // Room for one uploaded photo; see MAX_UPLOAD_BYTES. Vercel allows 4.5 MB.
+  experimental: { serverActions: { bodySizeLimit: "4.4mb" } },
   turbopack: {
     rules: {
       "*.css": {

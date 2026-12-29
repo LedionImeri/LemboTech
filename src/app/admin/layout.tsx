@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
 import { LogoutButton } from "@/components/auth/logout-button";
+import { NavTabs } from "@/components/layout/nav-tabs";
 import { Wordmark } from "@/components/layout/wordmark";
 import { Container } from "@/components/ui/container";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -11,6 +12,14 @@ export const metadata: Metadata = {
   title: { default: "Administrimi", template: "%s | Administrimi" },
   robots: { index: false },
 };
+
+const sections = [
+  { name: "Përmbledhje", href: "/admin" },
+  { name: "Porositë", href: "/admin/porosite" },
+  { name: "Produktet", href: "/admin/produktet" },
+  { name: "Kategoritë", href: "/admin/kategorite" },
+  { name: "Përdoruesit", href: "/admin/perdoruesit" },
+];
 
 export default function AdminLayout({ children }: { children: ReactNode }) {
   return (
@@ -44,6 +53,9 @@ async function AdminFrame({ children }: { children: ReactNode }) {
             </Link>
             <LogoutButton />
           </div>
+        </Container>
+        <Container>
+          <NavTabs label="Administrimi" items={sections} />
         </Container>
       </header>
       <main>

@@ -16,4 +16,4 @@ export function proxy(request: NextRequest) {
   return NextResponse.redirect(new URL(loginPath(pathname + search), request.url));
 }
 
-export const config = { matcher: ["/llogaria/:path*", "/admin/:path*"] };
+export const config = { matcher: ["/checkout/:path*", "/llogaria/:path*", "/admin/:path*"] };

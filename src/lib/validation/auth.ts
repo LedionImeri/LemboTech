@@ -1,19 +1,13 @@
 import { z } from "zod";
+import { personName } from "./text";
 
-const email = z
+export const emailSchema = z
   .string()
   .trim()
   .toLowerCase()
   .min(1, "Shkruaj email-in.")
   .max(254, "Email-i është shumë i gjatë.")
   .pipe(z.email("Shkruaj një email të vlefshëm, p.sh. emri@shembull.com."));
-
-const personName = (label: string) =>
-  z
-    .string()
-    .trim()
-    .min(1, `Shkruaj ${label}.`)
-    .max(80, "Lejohen më së shumti 80 karaktere.");
 
 // The upper limit stops very long inputs from being used to overload hashing.
 export const newPasswordSchema = z
@@ -22,7 +16,7 @@ export const newPasswordSchema = z
   .max(128, "Lejohen më së shumti 128 karaktere.");
 
 export const loginSchema = z.object({
-  email,
+  email: emailSchema,
   password: z
     .string()
     .min(1, "Shkruaj fjalëkalimin.")
@@ -33,7 +27,7 @@ export const registerSchema = z
   .object({
     firstName: personName("emrin"),
     lastName: personName("mbiemrin"),
-    email,
+    email: emailSchema,
     password: newPasswordSchema,
     confirmPassword: z.string().min(1, "Përsërite fjalëkalimin."),
   })

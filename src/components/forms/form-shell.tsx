@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 
 type FormShellProps = ComponentProps<"form"> & {
   error?: string;
+  success?: string;
   isPending: boolean;
   submitLabel: string;
   pendingLabel: string;
@@ -10,6 +11,7 @@ type FormShellProps = ComponentProps<"form"> & {
 
 export function FormShell({
   error,
+  success,
   isPending,
   submitLabel,
   pendingLabel,
@@ -28,6 +30,11 @@ export function FormShell({
       <Button type="submit" size="lg" disabled={isPending} className="mt-2 w-full">
         {isPending ? pendingLabel : submitLabel}
       </Button>
+      {success && !isPending && (
+        <p role="status" className="text-center text-sm text-success">
+          {success}
+        </p>
+      )}
     </form>
   );
 }

@@ -1,13 +1,13 @@
 "use client";
 
+import { FormShell } from "@/components/forms/form-shell";
+import { useActionForm } from "@/components/forms/use-action-form";
 import { TextField } from "@/components/ui/field";
 import { registerSchema } from "@/lib/validation/auth";
 import { registerAction } from "@/server/auth/actions";
-import { FormShell } from "./form-shell";
-import { useAuthForm } from "./use-auth-form";
 
 export function RegisterForm({ returnTo }: { returnTo: string }) {
-  const { field, formError, isPending, onSubmit } = useAuthForm(
+  const { field, formError, isPending, onSubmit } = useActionForm(
     registerSchema,
     { firstName: "", lastName: "", email: "", password: "", confirmPassword: "" },
     (input) => registerAction(input, returnTo),

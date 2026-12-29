@@ -6,18 +6,14 @@ import { Prisma } from "@/generated/prisma/client";
 import { safeReturnPath } from "@/lib/return-path";
 import { loginSchema, registerSchema } from "@/lib/validation/auth";
 import type { LoginInput, RegisterInput } from "@/lib/validation/auth";
+import type { FormResult } from "@/lib/validation/text";
+import { moveGuestCartTo } from "@/server/cart/cart";
 import { db } from "@/server/db";
 import { clientIp, withinLimits } from "@/server/rate-limit";
 import { signIn, signOut } from "./auth";
 import { CREDENTIALS, LoginError } from "./credentials";
 import type { LoginFailure } from "./credentials";
 import { hashPassword } from "./password";
-
-/** What a form gets back when the action did not succeed. */
-export type FormFailure<Input> = {
-  message?: string;
-  fieldErrors?: { [Field in keyof Input]?: string[] };
-};
 
 const loginMessages: Record<LoginFailure, string> = {
   invalid: "Email-i ose fjalëkalimi nuk është i saktë.",
@@ -30,7 +26,7 @@ const EMAIL_TAKEN = "Ky email është i regjistruar. Provo të hysh.";
 export async function loginAction(
   input: LoginInput,
   returnTo: string,
-): Promise<FormFailure<LoginInput>> {
+): Promise<FormResult<LoginInput>> {
   const parsed = loginSchema.safeParse(input);
   if (!parsed.success) {
     return { fieldErrors: parsed.error.flatten().fieldErrors };
@@ -42,13 +38,14 @@ export async function loginAction(
     if (error instanceof LoginError) return { message: loginMessages[error.reason] };
     throw error;
   }
+  await moveGuestCartTo({ email: parsed.data.email });
   redirect(safeReturnPath(returnTo));
 }
 
 export async function registerAction(
   input: RegisterInput,
   returnTo: string,
-): Promise<FormFailure<RegisterInput>> {
+): Promise<FormResult<RegisterInput>> {
   const parsed = registerSchema.safeParse(input);
   if (!parsed.success) {
     return { fieldErrors: parsed.error.flatten().fieldErrors };
@@ -90,6 +87,7 @@ export async function registerAction(
   }
 
   await signIn(CREDENTIALS, { email, password, redirect: false });
+  await moveGuestCartTo({ email });
   redirect(safeReturnPath(returnTo));
 }
 

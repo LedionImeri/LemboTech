@@ -29,6 +29,7 @@ export const getCurrentUser = cache(async () => {
       email: true,
       firstName: true,
       lastName: true,
+      phone: true,
       role: true,
       isActive: true,
       createdAt: true,

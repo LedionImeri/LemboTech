@@ -35,8 +35,17 @@ const dateParts = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
 });
 
+const timeFormatter = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Europe/Belgrade",
+  hour: "2-digit",
+  minute: "2-digit",
+});
+
 /** "29 dhjetor 2026". Month names are ours because browsers may lack Albanian ones. */
 export function formatDate(date: Date) {
   const [day, month, year] = dateParts.format(date).split("/").map(Number);
   return `${day} ${months[month - 1]} ${year}`;
 }
+
+/** "29 dhjetor 2026, 14:05" */
+export const formatDateTime = (date: Date) => `${formatDate(date)}, ${timeFormatter.format(date)}`;

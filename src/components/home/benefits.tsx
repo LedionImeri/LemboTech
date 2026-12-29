@@ -9,8 +9,8 @@ const benefits = [
   },
   {
     icon: PackageCheck,
-    title: "Stok i kontrolluar",
-    text: "Sasia në depo verifikohet para se të konfirmohet çdo porosi.",
+    title: "Stok demonstrues",
+    text: "Sasitë janë të simuluara dhe kontrollohen para se të konfirmohet çdo porosi.",
   },
   {
     icon: MapPin,

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatDate, formatPrice } from "./format";
+import { formatDate, formatDateTime, formatPrice } from "./format";
 
 const normalize = (value: string) => value.replace(/\s/g, " ");
 
@@ -21,5 +21,6 @@ describe("formatDate", () => {
     // 23:30 in UTC is already the next day in Kosovo.
     expect(formatDate(new Date("2026-12-31T23:30:00Z"))).toBe("1 janar 2027");
     expect(formatDate(new Date("2026-11-05T10:00:00Z"))).toBe("5 nëntor 2026");
+    expect(formatDateTime(new Date("2026-11-05T09:05:00Z"))).toBe("5 nëntor 2026, 10:05");
   });
 });

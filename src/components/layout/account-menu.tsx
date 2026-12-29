@@ -14,7 +14,7 @@ export async function AccountMenu() {
         <Link href="/hyr" className={linkStyle}>
           Hyr
         </Link>
-        <ButtonLink href="/regjistrohu" className="h-10">
+        <ButtonLink href="/regjistrohu" className="hidden h-10 sm:inline-flex">
           Krijo llogari
         </ButtonLink>
       </nav>
@@ -30,7 +30,7 @@ export async function AccountMenu() {
       )}
       <Link href="/llogaria" className={linkStyle}>
         <User aria-hidden className="size-5 shrink-0" strokeWidth={1.75} />
-        <span className="max-w-28 truncate sm:max-w-48">{user.firstName}</span>
+        <span className="max-w-48 truncate max-sm:sr-only">{user.firstName}</span>
       </Link>
     </nav>
   );

@@ -28,7 +28,12 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang={site.language} className={instrumentSans.variable}>
+    // The data attribute turns smooth scrolling off while changing pages.
+    <html
+      lang={site.language}
+      data-scroll-behavior="smooth"
+      className={instrumentSans.variable}
+    >
       <body className="font-sans antialiased">{children}</body>
     </html>
   );
